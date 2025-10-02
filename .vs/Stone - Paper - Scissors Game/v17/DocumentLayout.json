@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hznxn\\Desktop\\Stone - Paper - Scissors\\Stone - Paper - Scissors Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2EAAF9-618A-48B6-BDEB-964F5CB1EA0A}|Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.vcxproj|C:\\Users\\hznxn\\Desktop\\Stone - Paper - Scissors\\Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C2EAAF9-618A-48B6-BDEB-964F5CB1EA0A}|Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.vcxproj|solutionrelative:Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Stone - Paper - Scissors Game.cpp",
+              "DocumentMoniker": "C:\\Users\\hznxn\\Desktop\\Stone - Paper - Scissors\\Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.cpp",
+              "RelativeDocumentMoniker": "Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.cpp",
+              "ToolTip": "C:\\Users\\hznxn\\Desktop\\Stone - Paper - Scissors\\Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.cpp",
+              "RelativeToolTip": "Stone - Paper - Scissors Game\\Stone - Paper - Scissors Game.cpp",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAQwB0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-02T17:13:11.019Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
